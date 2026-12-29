@@ -1,0 +1,25 @@
+# Local runs may contain full requests and responses.
+runs/
+runs-*/
+raw/
+private/
+upload/
+data/main/
+blind.json
+*results.zip
+*results.zip.*
+decisions.json
+config.json
+settings.json
+.env
+.env.*
+*.key
+*.pem
+
+# Python and editor files
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.DS_Store
+Thumbs.db
