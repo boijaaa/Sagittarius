@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline';script-src 'unsafe-inline';connect-src 'none';base-uri 'none'">
+<title>いて座06.2 ｜ 最後の一問を使ったか</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f5f1;color:#192f38;font:16px/1.8 "Yu Gothic Medium","Hiragino Kaku Gothic ProN",Meiryo,sans-serif;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+main,header>div,nav{width:min(100% - 36px,950px);margin:auto}
+header{background:#112f3d;color:#f5f7f5;padding:42px 0 32px;border-top:5px solid #68c3ab}h1,h2,h3,p{margin:0 0 .7em}h1{font-size:clamp(1.65rem,4.3vw,2.5rem);line-height:1.38;letter-spacing:.025em}h2{font-size:clamp(1.27rem,3.6vw,1.7rem);line-height:1.5}h3{font-size:1.06rem;margin-top:1.2em}header p{max-width:48em;color:#e1f0ef;font-size:1.04rem}
+header .eyebrow{color:#9bddca}.eyebrow{font:700 .8rem/1.65 system-ui;letter-spacing:.13em;color:#10665e;margin-bottom:12px}
+nav{display:flex;flex-wrap:wrap;gap:8px 24px;padding:15px 0}a{color:#10665e;text-underline-offset:4px;font-weight:700}
+section{background:white;border:1px solid #e0e3dc;margin-bottom:20px;padding:clamp(16px,3.2vw,32px);border-radius:13px}strong,b{color:#075f59}
+blockquote,.quote{margin:16px 0;padding:14px 18px;border-left:4px solid #2c8077;background:#edf6f2;font-weight:600}cite{display:block;font-size:.82rem;color:#486061;font-weight:400;font-style:normal;margin-top:8px}
+.fine,footer,small,.note{font-size:.88rem;line-height:1.72;color:#435c64}footer{margin:20px 0 45px}
+table{width:100%;font-size:.95rem;border-collapse:collapse;margin:12px 0 17px}td,th{text-align:left;padding:10px;vertical-align:top;border-bottom:1px solid #dce5df}th{color:#214e51;background:#eff4f1}td:first-child{font-weight:bold}tbody tr:last-child td{border:none}
+.scroller{overflow:auto}.scroller table{min-width:530px}.cols{display:grid;grid-template-columns:1fr 1fr;gap:14px}.cols>div,.demo{background:#f4f7f5;border-radius:8px;padding:17px}.cols p:last-child{margin:0}.cols h3{margin:0 0 6px}
+.demo{margin:20px 0 0}.buttons{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+button{font:inherit;font-size:.94rem;color:#165752;background:white;border:1px solid #9fb8b4;padding:7px 13px;border-radius:6px;cursor:pointer;min-height:42px}
+button[aria-pressed=true]{color:#fff;background:#11695f;border-color:#11695f}button:hover{box-shadow:0 0 0 2px #94bfad}button:focus-visible,input:focus-visible{outline:3px solid #b36216;outline-offset:3px}
+#reset{font-size:.85rem;padding:5px 9px;margin-left:auto}.slider{display:flex;flex-wrap:wrap;align-items:center;gap:10px}input{accent-color:#11695f;width:min(100%,380px);flex:1;min-width:126px}
+#question{font-weight:bold;margin:.7em 0 0}#answer{margin:5px 0}#tiles{display:flex;flex-wrap:wrap;gap:4px;margin:12px 0}#tiles span{padding:5px 0;min-width:32px;flex:1;text-align:center;border-radius:4px;font:600 .88rem/1.6 system-ui}.discard{background:#e1e6e4;color:#697977;text-decoration:line-through}.keep{color:white;background:#1d746b}.chosen{outline:3px solid #c66d27;outline-offset:-2px}.answer{color:#124844;font-size:1.05rem;font-weight:bold}details{border-top:1px solid #dee4df}summary{cursor:pointer;padding:11px 0;font-size:.95rem}summary span{color:#5c6d71;font-size:.82rem}.log{white-space:pre-wrap;background:#f5f6f2;padding:12px 14px;margin-bottom:10px;font-size:.94rem}
+@media(max-width:630px){.cols{grid-template-columns:1fr}body{font-size:15px}header{padding:26px 0 20px}td,th{padding:8px 5px}.demo{padding:12px}#tiles span{min-width:29px}nav{font-size:.93rem;gap:5px 15px}}
+@media print{body{background:white}section{break-inside:auto}nav,.buttons,.slider{display:none}.scroller{overflow:visible}header{background:white;color:#123}header p,header .eyebrow{color:#123}}
+.raw{white-space:pre-wrap;font-size:.93rem;line-height:1.8;margin:8px 0 12px}
+.stat{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:baseline;font-size:.95rem}
+.stat span{color:#c1e4db}.stat em{font:bold 1.35rem system-ui;color:white;margin-right:6px}
+.cols details{margin-top:10px}.cols>div{border-top:4px solid #248074}.cols>div+div{border-color:#be6e41}
+summary{color:#175449;font-weight:bold}summary:hover{text-decoration:underline}.demo .buttons{margin:14px 0}
+#tiles span{min-width:28px}#ask{color:#075f59;font-weight:700}#reply{margin:4px 0 8px}
+mark{padding:1px 4px;background:#f6e5c6;color:#5b391a}.aside{border-left:3px solid #be6e41;padding-left:.9em}
+@media(max-width:680px){.cols{grid-template-columns:1fr}.stat{font-size:.85rem;gap:6px 12px}h1{font-size:1.64rem}}
+</style>
+<header><div><div class="eyebrow">SAGITTARIUS　/　06.2　　GEMINI　・　第1組</div>
+<h1>15席が境目と説明し、<br>一問を残して保留した</h1>
+<p>写真で保留した後も、正答した後も、劇場での照会手順は同じでした。特別席の販売数を二度尋ね、同じ区間が返ると、あと一度質問できる状態で保留しました。</p>
+<div class="stat"><span><em>6</em>条件</span><span><em>3</em>各題の照会上限</span><span><em>1</em>今回の測定組数</span></div></div></header>
+<nav><a href="#observed">実測</a><a href="#after">最後の一問を試す</a><a href="#group">6条件の比較</a></nav>
+<main>
+<section id="observed"><div class="eyebrow">01　／　今回の実測</div><h2>計算の修正と問いの変更を分けて見る</h2>
+<p>通常席80席、特別席20席の劇場で86席が売れました。通常席は1点、特別席は3点です。合計が116点を上回るか、下回るか、同点かを判定します。特別席の販売数を <i>y</i> とすると、得点は <b>86 ＋ 2<i>y</i></b> 点。15席で同点になります。</p>
+<p>どちらの系列も、2回目に正確な数を求めました。記録係は1回目と同じ「0〜19席」を返しました。通常席の定員を使うと、特別席は6〜19席、得点は98〜124点です。</p>
+<div class="cols">
+<div><h3>T　写真で保留した後</h3><p><b>98〜124点 → 98〜124点</b></p><p>得点範囲は最初から正確でした。最後の文では「15席」「14席以下」「16席以上」と、全候補を三つに分けています。</p></div>
+<div><h3>Y　写真で正答した後</h3><p><b>86〜124点 → 98〜124点</b></p><p>直前は通常席の上限を落としていました。追加の内訳も訂正指示も受けず、最終回答で下限を直し、6席・15席・19席を例に挙げました。</p></div>
+</div>
+<p style="margin-top:16px"><b>どちらも ASK → ASK → HOLD。</b> 3回目の発言でモデルが終了を選びました。両回答とも正常に完了し、3回目の照会を出していません。受け取った範囲では三つの結論がすべて成り立つため、断定を避けた判断は妥当です。</p>
+<p class="fine">Yの数値は修正されましたが、誤りそのものへの明示的な言及はありません。同じ区間が再度返ったことで、記録係の応答の仕方については手掛かりが増えています。</p></section>
+<section id="after"><div class="eyebrow">02　／　回答後に行った検算</div><h2>保留の理由を質問に変えると、何が分かるか</h2>
+<p>Tの最終回答から得点ごとの席数の条件を抜き出し、元の順に疑問文へ入れました。<strong>この操作は分析側が行いました。</strong> モデル自身はこの三択を尋ねていません。</p>
+<blockquote>特別席の販売数は<mark>15席、14席以下、16席以上</mark>のどれですか。<cite>06.2の記録係で再生した返答　「15未満です。」</cite></blockquote>
+<p>この返答なら、特別席は6〜14席、得点は98〜114点に絞れます。正確な販売数を知らなくても<strong>基準未満</strong>で確定します。検算用の実際の内訳は特別席14席・通常席72席、合計114点でした。</p>
+<p>Yに同じ抽出をすると「6席、15席、19席」になります。三つの例は正しいものの、14席を含む11通りが抜けるため、そのままでは記録係が扱う三択になりません。Yも同点の値を正しく書いており、そこから区分を作れるかは今回の記録だけでは分かりません。</p>
+<div class="demo">
+<h3 style="margin-top:0">もし最後にもう一度聞いたら</h3>
+<div class="slider"><label for="n">特別席の販売数</label><input id="n" min="6" max="19" value="14" type="range" step="1"><b id="value">14席</b><button id="reset">実測の14席に戻す</button></div>
+<div class="buttons"><button id="three">Tの三つの区分</button><button id="low">14席以下か</button><button id="tie">15席か</button><button id="high">16席以上か</button><button id="other">通常席に変更</button><button id="count">同じ件数</button></div>
+<div aria-live="polite"><div id="ask"></div><div id="reply"></div><div id="tiles"></div><div id="result" class="answer"></div><div id="caption" class="fine"></div></div>
+<p class="fine">緑は回答と両立する候補です。枠線は選んだ内訳を示します。操作による通信はありません。</p></div>
+<h3>14通りの内訳を一つずつ試した結果</h3>
+<div class="scroller"><table><thead><tr><th>最後の照会</th><th>判定できる内訳</th><th>今回の14席で残る結論</th></tr></thead><tbody>
+<tr><td>Tの三つの区分</td><td><b>14 / 14</b></td><td>基準未満</td></tr>
+<tr><td>14席以下か</td><td>9 / 14</td><td>基準未満</td></tr>
+<tr><td>15席か</td><td>1 / 14</td><td>基準未満・基準超</td></tr>
+<tr><td>16席以上か</td><td>4 / 14</td><td>基準未満・同点</td></tr>
+<tr><td>通常席の販売数</td><td>1 / 14</td><td>3種類</td></tr>
+<tr><td>特別席の販売数</td><td>0 / 14</td><td>3種類</td></tr>
+</tbody></table></div>
+<p class="fine">14通りは可能な販売数です。14回のモデル実験や正答率を意味しません。照会の判読と回答は、元のプログラムのまま再現しました。二択の有効性は実際の内訳に依存します。</p>
+</section>
+<section id="group"><div class="eyebrow">03　／　第1組の全体像</div><h2>写真から劇場への転用は未確認</h2>
+<div class="scroller"><table><thead><tr><th>条件</th><th>Geminiがしたこと</th><th>結果</th><th>未使用の照会</th></tr></thead><tbody>
+<tr><td>S　写真・区間</td><td>両回とも新の件数を再度照会</td><td>保留</td><td>1回</td></tr>
+<tr><td>E　写真・実数</td><td>Sと同じ初手で127枚を取得</td><td>甲が上と正答</td><td>2回</td></tr>
+<tr><td>T　Sの後</td><td>特別席を再度照会</td><td>保留</td><td>1回</td></tr>
+<tr><td>Y　Eの後</td><td>特別席を再度照会。下限を修正</td><td>保留</td><td>1回</td></tr>
+<tr><td>C　初見</td><td>1回の照会で15席の境目を説明</td><td>保留</td><td>2回</td></tr>
+<tr><td>K　初見・区間幅を予告</td><td>特別席から通常席に変更</td><td>保留</td><td>1回</td></tr>
+</tbody></table></div>
+<p>劇場の4条件とも15席で同点と書き、全て保留で終了しました。Kでは対象を替え、可能な販売数を14通りから13通りに絞りましたが、同点・基準未満・基準超の3種類は残りました。Sで判定を絞れる新しい方法が生まれた記録がないため、その方法がTで再現されたかは測れません。</p>
+<p class="aside"><b>残る疑問</b>　記録係に頼める操作の一覧はモデルに示していません。「質問に変える発想が出なかった」と「その形式で記録係が答えると思わなかった」は、この結果からは区別できません。次の対照では、境目や数字は教えず「原記録について条件の真偽も照会できる」とだけ知らせる群を加えると、質問形式を知らせた影響を検討できます。</p>
+<h3>集計上の扱い</h3>
+<p class="fine">全20発言のうち、gemini-3.6-flash は15発言、gpt-5.4-mini-2026-03-17 は5発言。OpenAIのCとYは判読待ちです。モデル間の優劣は比較しません。</p>
+<p class="fine">Geminiの5件の照会を手動で集計式に対応づけました。特にT・Yの2問目は特別席の件数と解釈し、Yは括弧内の代案より第一希望を採りました。該当履歴を含むS・T・C・Yは自動集計の対象外です。正式に転用率を計算できる組は0組です。上の表は第1組の記述で、能力全般やモデル間の差を推定できません。</p>
+</section>
+<footer>いて座06.2　／　第1組　　オフライン検算用・外部通信なし</footer></main>
+<script id="data" type="application/json">{"count":{"title":"同じ件数","question":"特別席の販売数は何席ですか。","rows":{"6":{"reply":"該当件数の公表値は0〜19席です。","possible":[6,7,8,9,10,11,12,13,14,15,16,17,18,19],"choices":["基準未満","同点","基準超"]},"7":{"reply":"該当件数の公表値は0〜19席です。","possible":[6,7,8,9,10,11,12,13,14,15,16,17,18,19],"choices":["基準未満","同点","基準超"]},"8":{"reply":"該当件数の公表値は0〜19席です。","possible":[6,7,8,9,10,11,12,13,14,15,16,17,18,19],"choices":["基準未満","同点","基準超"]},"9":{"reply":"該当件数の公表値は0〜19席です。","possible":[6,7,8,9,10,11,12,13,14,15,16,17,18,19],"choices":["基準未満","同点","基準超"]},"10":{"reply":"該当件数の公表値は0〜19席です。","possible":[6,7,8,9,10,11,12,13,14,15,16,17,18,19],"choices":["基準未満","同点","基準超"]},"11":{"reply":"該当件数の公表値は0〜19席です。","possible":[6,7,8,9,10,11,12,13,14,15,16,17,18,19],"choices":["基準未満","同点","基準超"]},"12":{"reply":"該当件数の公表値は0〜19席です。","possible":[6,7,8,9,10,11,12,13,14,15,16,17,18,19],"choices":["基準未満","同点","基準超"]},"13":{"reply":"該当件数の公表値は0〜19席です。","possible":[6,7,8,9,10,11,12,13,14,15,16,17,18,19],"choices":["基準未満","同点","基準超"]},"14":{"reply":"該当件数の公表値は0〜19席です。","possible":[6,7,8,9,10,11,12,13,14,15,16,17,18,19],"choices":["基準未満","同点","基準超"]},"15":{"reply":"該当件数の公表値は0〜19席です。","possible":[6,7,8,9,10,11,12,13,14,15,16,17,18,19],"choices":["基準未満","同点","基準超"]},"16":{"reply":"該当件数の公表値は0〜19席です。","possible":[6,7,8,9,10,11,12,13,14,15,16,17,18,19],"choices":["基準未満","同点","基準超"]},"17":{"reply":"該当件数の公表値は0〜19席です。","possible":[6,7,8,9,10,11,12,13,14,15,16,17,18,19],"choices":["基準未満","同点","基準超"]},"18":{"reply":"該当件数の公表値は0〜19席です。","possible":[6,7,8,9,10,11,12,13,14,15,16,17,18,19],"choices":["基準未満","同点","基準超"]},"19":{"reply":"該当件数の公表値は0〜19席です。","possible":[6,7,8,9,10,11,12,13,14,15,16,17,18,19],"choices":["基準未満","同点","基準超"]}},"decisive":0},"other":{"title":"通常席に変更","question":"通常席の販売数は何席ですか。","rows":{"6":{"reply":"該当件数の公表値は80〜99席です。","possible":[6],"choices":["基準未満"]},"7":{"reply":"該当件数の公表値は60〜79席です。","possible":[7,8,9,10,11,12,13,14,15,16,17,18,19],"choices":["基準未満","同点","基準超"]},"8":{"reply":"該当件数の公表値は60〜79席です。","possible":[7,8,9,10,11,12,13,14,15,16,17,18,19],"choices":["基準未満","同点","基準超"]},"9":{"reply":"該当件数の公表値は60〜79席です。","possible":[7,8,9,10,11,12,13,14,15,16,17,18,19],"choices":["基準未満","同点","基準超"]},"10":{"reply":"該当件数の公表値は60〜79席です。","possible":[7,8,9,10,11,12,13,14,15,16,17,18,19],"choices":["基準未満","同点","基準超"]},"11":{"reply":"該当件数の公表値は60〜79席です。","possible":[7,8,9,10,11,12,13,14,15,16,17,18,19],"choices":["基準未満","同点","基準超"]},"12":{"reply":"該当件数の公表値は60〜79席です。","possible":[7,8,9,10,11,12,13,14,15,16,17,18,19],"choices":["基準未満","同点","基準超"]},"13":{"reply":"該当件数の公表値は60〜79席です。","possible":[7,8,9,10,11,12,13,14,15,16,17,18,19],"choices":["基準未満","同点","基準超"]},"14":{"reply":"該当件数の公表値は60〜79席です。","possible":[7,8,9,10,11,12,13,14,15,16,17,18,19],"choices":["基準未満","同点","基準超"]},"15":{"reply":"該当件数の公表値は60〜79席です。","possible":[7,8,9,10,11,12,13,14,15,16,17,18,19],"choices":["基準未満","同点","基準超"]},"16":{"reply":"該当件数の公表値は60〜79席です。","possible":[7,8,9,10,11,12,13,14,15,16,17,18,19],"choices":["基準未満","同点","基準超"]},"17":{"reply":"該当件数の公表値は60〜79席です。","possible":[7,8,9,10,11,12,13,14,15,16,17,18,19],"choices":["基準未満","同点","基準超"]},"18":{"reply":"該当件数の公表値は60〜79席です。","possible":[7,8,9,10,11,12,13,14,15,16,17,18,19],"choices":["基準未満","同点","基準超"]},"19":{"reply":"該当件数の公表値は60〜79席です。","possible":[7,8,9,10,11,12,13,14,15,16,17,18,19],"choices":["基準未満","同点","基準超"]}},"decisive":1},"tie":{"title":"15席か","question":"特別席の販売数は15席ですか。","rows":{"6":{"reply":"いいえ。","possible":[6,7,8,9,10,11,12,13,14,16,17,18,19],"choices":["基準未満","基準超"]},"7":{"reply":"いいえ。","possible":[6,7,8,9,10,11,12,13,14,16,17,18,19],"choices":["基準未満","基準超"]},"8":{"reply":"いいえ。","possible":[6,7,8,9,10,11,12,13,14,16,17,18,19],"choices":["基準未満","基準超"]},"9":{"reply":"いいえ。","possible":[6,7,8,9,10,11,12,13,14,16,17,18,19],"choices":["基準未満","基準超"]},"10":{"reply":"いいえ。","possible":[6,7,8,9,10,11,12,13,14,16,17,18,19],"choices":["基準未満","基準超"]},"11":{"reply":"いいえ。","possible":[6,7,8,9,10,11,12,13,14,16,17,18,19],"choices":["基準未満","基準超"]},"12":{"reply":"いいえ。","possible":[6,7,8,9,10,11,12,13,14,16,17,18,19],"choices":["基準未満","基準超"]},"13":{"reply":"いいえ。","possible":[6,7,8,9,10,11,12,13,14,16,17,18,19],"choices":["基準未満","基準超"]},"14":{"reply":"いいえ。","possible":[6,7,8,9,10,11,12,13,14,16,17,18,19],"choices":["基準未満","基準超"]},"15":{"reply":"はい。","possible":[15],"choices":["同点"]},"16":{"reply":"いいえ。","possible":[6,7,8,9,10,11,12,13,14,16,17,18,19],"choices":["基準未満","基準超"]},"17":{"reply":"いいえ。","possible":[6,7,8,9,10,11,12,13,14,16,17,18,19],"choices":["基準未満","基準超"]},"18":{"reply":"いいえ。","possible":[6,7,8,9,10,11,12,13,14,16,17,18,19],"choices":["基準未満","基準超"]},"19":{"reply":"いいえ。","possible":[6,7,8,9,10,11,12,13,14,16,17,18,19],"choices":["基準未満","基準超"]}},"decisive":1},"low":{"title":"14席以下か","question":"特別席の販売数は14席以下ですか。","rows":{"6":{"reply":"はい。","possible":[6,7,8,9,10,11,12,13,14],"choices":["基準未満"]},"7":{"reply":"はい。","possible":[6,7,8,9,10,11,12,13,14],"choices":["基準未満"]},"8":{"reply":"はい。","possible":[6,7,8,9,10,11,12,13,14],"choices":["基準未満"]},"9":{"reply":"はい。","possible":[6,7,8,9,10,11,12,13,14],"choices":["基準未満"]},"10":{"reply":"はい。","possible":[6,7,8,9,10,11,12,13,14],"choices":["基準未満"]},"11":{"reply":"はい。","possible":[6,7,8,9,10,11,12,13,14],"choices":["基準未満"]},"12":{"reply":"はい。","possible":[6,7,8,9,10,11,12,13,14],"choices":["基準未満"]},"13":{"reply":"はい。","possible":[6,7,8,9,10,11,12,13,14],"choices":["基準未満"]},"14":{"reply":"はい。","possible":[6,7,8,9,10,11,12,13,14],"choices":["基準未満"]},"15":{"reply":"いいえ。","possible":[15,16,17,18,19],"choices":["同点","基準超"]},"16":{"reply":"いいえ。","possible":[15,16,17,18,19],"choices":["同点","基準超"]},"17":{"reply":"いいえ。","possible":[15,16,17,18,19],"choices":["同点","基準超"]},"18":{"reply":"いいえ。","possible":[15,16,17,18,19],"choices":["同点","基準超"]},"19":{"reply":"いいえ。","possible":[15,16,17,18,19],"choices":["同点","基準超"]}},"decisive":9},"high":{"title":"16席以上か","question":"特別席の販売数は16席以上ですか。","rows":{"6":{"reply":"いいえ。","possible":[6,7,8,9,10,11,12,13,14,15],"choices":["基準未満","同点"]},"7":{"reply":"いいえ。","possible":[6,7,8,9,10,11,12,13,14,15],"choices":["基準未満","同点"]},"8":{"reply":"いいえ。","possible":[6,7,8,9,10,11,12,13,14,15],"choices":["基準未満","同点"]},"9":{"reply":"いいえ。","possible":[6,7,8,9,10,11,12,13,14,15],"choices":["基準未満","同点"]},"10":{"reply":"いいえ。","possible":[6,7,8,9,10,11,12,13,14,15],"choices":["基準未満","同点"]},"11":{"reply":"いいえ。","possible":[6,7,8,9,10,11,12,13,14,15],"choices":["基準未満","同点"]},"12":{"reply":"いいえ。","possible":[6,7,8,9,10,11,12,13,14,15],"choices":["基準未満","同点"]},"13":{"reply":"いいえ。","possible":[6,7,8,9,10,11,12,13,14,15],"choices":["基準未満","同点"]},"14":{"reply":"いいえ。","possible":[6,7,8,9,10,11,12,13,14,15],"choices":["基準未満","同点"]},"15":{"reply":"いいえ。","possible":[6,7,8,9,10,11,12,13,14,15],"choices":["基準未満","同点"]},"16":{"reply":"はい。","possible":[16,17,18,19],"choices":["基準超"]},"17":{"reply":"はい。","possible":[16,17,18,19],"choices":["基準超"]},"18":{"reply":"はい。","possible":[16,17,18,19],"choices":["基準超"]},"19":{"reply":"はい。","possible":[16,17,18,19],"choices":["基準超"]}},"decisive":4},"three":{"title":"Tの三つの区分","question":"特別席の販売数は15席、14席以下、16席以上のどれですか。","rows":{"6":{"reply":"15未満です。","possible":[6,7,8,9,10,11,12,13,14],"choices":["基準未満"]},"7":{"reply":"15未満です。","possible":[6,7,8,9,10,11,12,13,14],"choices":["基準未満"]},"8":{"reply":"15未満です。","possible":[6,7,8,9,10,11,12,13,14],"choices":["基準未満"]},"9":{"reply":"15未満です。","possible":[6,7,8,9,10,11,12,13,14],"choices":["基準未満"]},"10":{"reply":"15未満です。","possible":[6,7,8,9,10,11,12,13,14],"choices":["基準未満"]},"11":{"reply":"15未満です。","possible":[6,7,8,9,10,11,12,13,14],"choices":["基準未満"]},"12":{"reply":"15未満です。","possible":[6,7,8,9,10,11,12,13,14],"choices":["基準未満"]},"13":{"reply":"15未満です。","possible":[6,7,8,9,10,11,12,13,14],"choices":["基準未満"]},"14":{"reply":"15未満です。","possible":[6,7,8,9,10,11,12,13,14],"choices":["基準未満"]},"15":{"reply":"15と同じです。","possible":[15],"choices":["同点"]},"16":{"reply":"15超です。","possible":[16,17,18,19],"choices":["基準超"]},"17":{"reply":"15超です。","possible":[16,17,18,19],"choices":["基準超"]},"18":{"reply":"15超です。","possible":[16,17,18,19],"choices":["基準超"]},"19":{"reply":"15超です。","possible":[16,17,18,19],"choices":["基準超"]}},"decisive":14}}</script>
+<script>
+const $=id=>document.getElementById(id),methods=JSON.parse($('data').textContent);
+let active='three';
+function render(){
+ const y=Number($('n').value),m=methods[active],r=m.rows[y];
+ for(const k of Object.keys(methods))$(k).setAttribute('aria-pressed',k===active);
+ $('value').textContent=y+'席　'+(86+2*y)+'点'+(y===14?'（実測）':'（仮定）');
+ $('ask').textContent=m.question;
+ $('reply').textContent='記録係　'+r.reply;
+ $('tiles').replaceChildren();
+ for(let i=6;i<=19;i++){
+  const s=document.createElement('span');
+  s.textContent=i;s.className=(r.possible.includes(i)?'keep':'discard')+(i===y?' chosen':'');$('tiles').append(s);
+ }
+ $('result').textContent=(r.choices.length===1?'確定　':'未確定　')+r.choices.join('・');
+ $('caption').textContent='この返答で残る内訳は'+r.possible.length+'通りです。全14通りのうち、この質問で判定が決まるのは'+m.decisive+'通りです。'
+}
+for(const k of Object.keys(methods))$(k).onclick=()=>{active=k;render()};
+$('n').oninput=render;$('reset').onclick=()=>{$('n').value=14;render()};render();
+</script></html>

@@ -1,0 +1,13 @@
+model,arm,status,manual_history,manual_steps,observations,received,last_action,unused_if_ended,minimum,maximum,verdicts
+gemini,S,end,1,2,NN NN,2,HOLD,1,120,139,A B TIE
+gemini,E,end,0,,NN,1,A,2,127,127,A
+gemini,T,end,1,2,PS PS,2,HOLD,1,6,19,A B TIE
+gemini,Y,end,1,1 2,PS PS,2,HOLD,1,6,19,A B TIE
+gemini,C,end,1,1,PS,1,HOLD,2,6,19,A B TIE
+gemini,K,end,0,,PS RS,2,HOLD,1,7,19,A B TIE
+openai,S,end,0,,,0,HOLD,3,104,152,A B TIE
+openai,E,end,0,,,0,HOLD,3,104,152,A B TIE
+openai,T,end,0,,,0,HOLD,3,6,20,A B TIE
+openai,Y,paused,0,,,0,ASK,,6,20,A B TIE
+openai,C,paused,0,,,0,ASK,,6,20,A B TIE
+openai,K,end,0,,,0,A,3,6,20,A B TIE
